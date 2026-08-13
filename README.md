@@ -16,3 +16,7 @@
 ## 🏭 OT/ICS Protocol Security
 ![Modbus](https://img.shields.io/badge/Modbus_ICS_Protocol-0B3D2E)
 ![Wireshark](https://img.shields.io/badge/Wireshark_Packet_Analysis-0B3D2E)
+
+## 📍 Currently
+- Building portfolio projects
+- Studying for CISSP
